@@ -1,0 +1,11 @@
+[project]
+name = "netbox-multi-tenancy-test"
+version = "1.0.0"
+description = "Test suite for NetBox 4.5.2 Owner-based multi-tenancy"
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+]
+
+[tool.uv]
+dev-dependencies = []
