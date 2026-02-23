@@ -26,6 +26,27 @@ These users are created by `provision.py`:
 API tokens (v2 Bearer format) are generated for each user during provisioning and saved
 to `state.json`. They are printed to the console and used by the test suite automatically.
 
+## Prerequisites
+
+### Install uv (Python package manager)
+
+This project uses [uv](https://docs.astral.sh/uv/) to manage the Python virtual environment
+and dependencies. If you don't have it installed:
+
+```bash
+# macOS (via Homebrew)
+brew install uv
+
+# macOS / Linux (standalone installer)
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Verify installation
+uv --version
+```
+
+`uv` will automatically create a virtual environment and install dependencies when you
+run `uv sync`. Python 3.12+ is required and `uv` will download it if needed.
+
 ## Quick Start
 
 ```bash
